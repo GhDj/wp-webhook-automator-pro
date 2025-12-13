@@ -1,0 +1,29 @@
+{
+    "name": "ghdj/wp-webhook-automator-pro",
+    "description": "Pro features for WP Webhook Automator",
+    "type": "wordpress-plugin",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Ghabri Jalel",
+            "email": "ghabri.dajlel@gmail.com",
+            "homepage": "https://dev-tools.online"
+        }
+    ],
+    "require": {
+        "php": ">=8.0",
+        "freemius/wordpress-sdk": "^2.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "WWA\\Pro\\": "src/Pro/"
+        }
+    },
+    "scripts": {
+        "build": "composer install --no-dev --optimize-autoloader"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}

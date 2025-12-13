@@ -1,0 +1,11 @@
+# Exclude from distribution zip
+.git
+.github
+.gitignore
+.distignore
+tests
+phpunit.xml
+composer.json
+composer.lock
+*.md
+Makefile
