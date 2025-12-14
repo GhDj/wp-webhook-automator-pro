@@ -1,23 +1,23 @@
-# WP Webhook Automator Pro
+# Webhook Automator Pro
 
-Private repository for WP Webhook Automator Pro features.
+Private repository for Webhook Automator Pro features.
 
 ## Requirements
 
-- WP Webhook Automator (free version) must be installed and active
+- Webhook Automator (free version) must be installed and active
 - Valid Freemius license
 
 ## Development Setup
 
 ```bash
 # Clone the repository
-git clone https://github.com/GhDj/wp-webhook-automator-pro.git
+git clone https://github.com/GhDj/webhook-automator-pro.git
 
 # Install dependencies
 composer install
 
 # Link to WordPress plugins directory for testing
-ln -s /path/to/wp-webhook-automator-pro /path/to/wordpress/wp-content/plugins/
+ln -s /path/to/webhook-automator-pro /path/to/wordpress/wp-content/plugins/
 ```
 
 ## Pro Features
@@ -59,7 +59,7 @@ Add these secrets to the repository for automated deployment:
 
 ## Release Process
 
-1. Update version in `wp-webhook-automator-pro.php`
+1. Update version in `webhook-automator-pro.php`
 2. Update CHANGELOG.md
 3. Commit changes
 4. Create and push tag:
@@ -72,7 +72,7 @@ Add these secrets to the repository for automated deployment:
 ## File Structure
 
 ```
-wp-webhook-automator-pro/
+webhook-automator-pro/
 ├── .github/
 │   └── workflows/
 │       └── release.yml          # Freemius deployment
@@ -85,7 +85,7 @@ wp-webhook-automator-pro/
 ├── .gitignore
 ├── composer.json
 ├── README.md
-└── wp-webhook-automator-pro.php # Main plugin file
+└── webhook-automator-pro.php    # Main plugin file
 ```
 
 ## License

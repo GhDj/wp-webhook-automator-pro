@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to WP Webhook Automator Pro will be documented in this file.
+All notable changes to Webhook Automator Pro will be documented in this file.
 
 ## [Unreleased]
 
@@ -17,5 +17,5 @@ All notable changes to WP Webhook Automator Pro will be documented in this file.
 - Scheduled triggers endpoint (placeholder)
 - Advanced conditions UI placeholder
 
-[Unreleased]: https://github.com/GhDj/wp-webhook-automator-pro/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/GhDj/wp-webhook-automator-pro/releases/tag/v1.0.0
+[Unreleased]: https://github.com/GhDj/webhook-automator-pro/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/GhDj/webhook-automator-pro/releases/tag/v1.0.0

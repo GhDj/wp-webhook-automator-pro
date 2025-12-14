@@ -1,6 +1,6 @@
 {
-    "name": "ghdj/wp-webhook-automator-pro",
-    "description": "Pro features for WP Webhook Automator",
+    "name": "ghdj/webhook-automator-pro",
+    "description": "Pro features for Webhook Automator",
     "type": "wordpress-plugin",
     "license": "GPL-2.0-or-later",
     "authors": [

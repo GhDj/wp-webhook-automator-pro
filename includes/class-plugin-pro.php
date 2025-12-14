@@ -126,24 +126,24 @@ class WWA_Plugin_Pro {
      */
     public function add_pro_settings( array $sections ): array {
         $sections['pro'] = array(
-            'title'  => __( 'Pro Features', 'wp-webhook-automator-pro' ),
+            'title'  => __( 'Pro Features', 'webhook-automator-pro' ),
             'fields' => array(
                 'scheduled_webhooks' => array(
-                    'title'       => __( 'Scheduled Webhooks', 'wp-webhook-automator-pro' ),
+                    'title'       => __( 'Scheduled Webhooks', 'webhook-automator-pro' ),
                     'type'        => 'checkbox',
-                    'description' => __( 'Enable scheduled/cron-based webhook triggers.', 'wp-webhook-automator-pro' ),
+                    'description' => __( 'Enable scheduled/cron-based webhook triggers.', 'webhook-automator-pro' ),
                     'default'     => true,
                 ),
                 'incoming_webhooks' => array(
-                    'title'       => __( 'Incoming Webhooks', 'wp-webhook-automator-pro' ),
+                    'title'       => __( 'Incoming Webhooks', 'webhook-automator-pro' ),
                     'type'        => 'checkbox',
-                    'description' => __( 'Receive webhooks from external services.', 'wp-webhook-automator-pro' ),
+                    'description' => __( 'Receive webhooks from external services.', 'webhook-automator-pro' ),
                     'default'     => true,
                 ),
                 'advanced_conditions' => array(
-                    'title'       => __( 'Advanced Conditions', 'wp-webhook-automator-pro' ),
+                    'title'       => __( 'Advanced Conditions', 'webhook-automator-pro' ),
                     'type'        => 'checkbox',
-                    'description' => __( 'Enable complex conditional logic for webhook triggers.', 'wp-webhook-automator-pro' ),
+                    'description' => __( 'Enable complex conditional logic for webhook triggers.', 'webhook-automator-pro' ),
                     'default'     => true,
                 ),
             ),
@@ -160,11 +160,11 @@ class WWA_Plugin_Pro {
     public function render_advanced_conditions( $webhook ): void {
         ?>
         <div class="wwa-form-section wwa-pro-section">
-            <h3><?php esc_html_e( 'Advanced Conditions', 'wp-webhook-automator-pro' ); ?> <span class="wwa-pro-badge">PRO</span></h3>
-            <p class="description"><?php esc_html_e( 'Add complex conditions to control when this webhook fires.', 'wp-webhook-automator-pro' ); ?></p>
+            <h3><?php esc_html_e( 'Advanced Conditions', 'webhook-automator-pro' ); ?> <span class="wwa-pro-badge">PRO</span></h3>
+            <p class="description"><?php esc_html_e( 'Add complex conditions to control when this webhook fires.', 'webhook-automator-pro' ); ?></p>
             <!-- Advanced conditions UI will be rendered here -->
             <div id="wwa-advanced-conditions">
-                <p><em><?php esc_html_e( 'Coming soon: Build complex AND/OR condition groups.', 'wp-webhook-automator-pro' ); ?></em></p>
+                <p><em><?php esc_html_e( 'Coming soon: Build complex AND/OR condition groups.', 'webhook-automator-pro' ); ?></em></p>
             </div>
         </div>
         <?php

@@ -24,7 +24,7 @@ if ( ! function_exists( 'wwa_pro_fs' ) ) {
 
             $wwa_pro_fs = fs_dynamic_init( array(
                 'id'                  => 'YOUR_FREEMIUS_PLUGIN_ID',
-                'slug'                => 'wp-webhook-automator-pro',
+                'slug'                => 'webhook-automator-pro',
                 'type'                => 'plugin',
                 'public_key'          => 'YOUR_PUBLIC_KEY',
                 'is_premium'          => true,
